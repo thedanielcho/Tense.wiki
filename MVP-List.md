@@ -41,11 +41,11 @@ Tense is a clone of Slack, which allows users to communicate to groups of people
 
 ## BONUS
 
-### 7. Live typing
+### 8. Live typing
 * Have each message/post be updated live as the user is typing it rather than after sending/finishing it to make things more tense
 * Messages will be ordered by creation date, and if more people start a message before you are done, their messages will come after yours
 * If your message is empty after finishing it, it will be deleted and removed
 
-### 8. Threads
+### 9. Threads
 * Add the ability to reply to specific messages and create threads
 * Threads will be displayed in the right sidebar
