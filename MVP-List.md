@@ -5,7 +5,7 @@ Tense is a clone of Slack, which allows users to communicate to groups of people
 ### 2. Account creation and authentication (2 days)
 
 * Sign in, sign out, sign up
-  * Sign up requires username, password, and display name.
+  * Sign up requires email, password, and display name.
   * After signing up, users are automatically logged in until they log out
 * Can't access main app without signing in
   * Will prompt users to sign in/create an account on home page
