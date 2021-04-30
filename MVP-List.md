@@ -1,4 +1,4 @@
-Tense is a clone of Slack, which allows users to communicate to groups of people through channels or in small groups through direct messages.
+Tense is a clone of Slack, which allows users to communicate to groups of people through channels or in small groups through direct messages. I plan to include a feature to make the app a bit more 'tense' by having all messages update live while they are being typed instead of only after being sent.
 
 ### 1. Host on Heroku (.5 days)
 
