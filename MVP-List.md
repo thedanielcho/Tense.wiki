@@ -6,10 +6,14 @@ Tense is a clone of Slack, which allows users to communicate to groups of people
 
 * Sign in, sign out, sign up
   * Sign up requires email, password, and display name.
+    * Trying to sign up with an email already in the database will redirect the user back to the sign up page with an error message
+    * Trying to sign up with a password with a length less than 6 will redirect the user back to the sign up page
   * After signing up, users are automatically logged in until they log out
+  * Sign in attempts with invalid credentials will redirect the user back to the log in screen with an error message flash
 * Can't access main app without signing in
   * Will prompt users to sign in/create an account on home page
 * Demo account exists for trial purposes
+
 
 ### 3. Channel creation and usage (2 days)
 * Users can create channels
