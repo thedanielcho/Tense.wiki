@@ -15,31 +15,31 @@
     * LoginHeader
     * JoinPrompt
 * /login
-  *   SessionForm
+  * SessionForm
 * /signup
-    *   SessionForm
+    * SessionForm
 
 ## If logged in:
-`/`
-  `RightSidebar`
-    `ChannelList`   
-    `DirectMessageList`
-`/channel/:channelId`
-  `Channel`
-    `MessagesList`
-      `MessageItem`
-`/channel/:channelId/RightSidebar`
-  `RightSidebar`
-`/channel/:channelId/RightSidebar/about`
-  `Description`
-`/channel/:channelId/RightSidebar`
-  `MemberList`
-`/directmessages/:directMessageId`
-  `DirectMessage`
-    `MessagesList`
-      `MessageItem`
-`/ (exact)`
-  Redirects to current user's first channel (channel at the top of the list)
+* `/`
+  * `RightSidebar`
+    * `ChannelList`   
+    * `DirectMessageList`
+* `/channel/:channelId`
+  * `Channel`
+    * `MessagesList`
+      * `MessageItem`
+* `/channel/:channelId/RightSidebar`
+  * `RightSidebar`
+* `/channel/:channelId/RightSidebar/about`
+  * `Description`
+* `/channel/:channelId/RightSidebar`
+  * `MemberList`
+* `/directmessages/:directMessageId`
+  * `DirectMessage`
+    * `MessagesList`
+      * `MessageItem`
+* `/ (exact)`
+  * Redirects to current user's first channel (channel at the top of the list)
 
 ## Modals:
 * Creating new channels
