@@ -15,14 +15,14 @@
 * `POST /api/session` log in
 * `DELETE /api/session` log out
 
-## `Channels`
+## `channels`
 * `GET /api/users/:user_id/channels` returns a list of all channels a user is in
 * `GET /api/channels/:id` returns all the information for a specified channel
 * `POST /api/channels` creates a new channel in the database, setting the admin as current user and returns that channel's info
 * `PATCH /api/channels/:id` edit a channel if current user is the admin
 * `DELETE /api/channels/:id` delete a channel if current user is the admin
  
-## `Messages`
+## `messages`
 * `GET /api/channels/:channel_id/messages` returns a list of all messages for a specified channel
 * `GET /api/direct_messages/:direct_message_id/messages` returns a list of all messages for a specified DM
 * `POST /api/channels/:channel_id/messages` creates a new message in the specified channel
