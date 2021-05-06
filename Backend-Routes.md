@@ -38,5 +38,7 @@
 Note: There's no edit or delete route because there's nothing to edit and DM's can't be deleted
 
 ## `memberships`
-`POST /api/channels/:channel_id/memberships` adds current user to specified channel
-`DELETE /api/channels/:channel_id/memberships` removes current user from specified channel
+* `POST /api/channels/:channel_id/memberships` adds current user to specified channel
+* `DELETE /api/channels/:channel_id/memberships` removes current user from specified channel
+<br>
+Note: Not sure how to handle memberships for DMs
