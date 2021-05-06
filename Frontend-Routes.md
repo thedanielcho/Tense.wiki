@@ -6,6 +6,7 @@
       * `DirectMessageList`
     * [Main Component]
       * `RightSidebar`
+        * `Description`
         * `MemberList`
 
 ## If not logged in:
@@ -19,12 +20,28 @@
     *   SessionForm
 
 ## If logged in:
-/channel/:id
-  LeftSidebar
-  
-    
-
+`/`
+  `RightSidebar`
+    `ChannelList`   
+    `DirectMessageList`
+`/channel/:channelId`
+  `Channel`
+    `MessagesList`
+      `MessageItem`
+`/channel/:channelId/RightSidebar`
+  `RightSidebar`
+`/channel/:channelId/RightSidebar/about`
+  `Description`
+`/channel/:channelId/RightSidebar`
+  `MemberList`
+`/directmessages/:directMessageId`
+  `DirectMessage`
+    `MessagesList`
+      `MessageItem`
+`/ (exact)`
+  Redirects to current user's first channel (channel at the top of the list)
 
 ## Modals:
 * Creating new channels
 * Inviting people to channel
+* User show page
