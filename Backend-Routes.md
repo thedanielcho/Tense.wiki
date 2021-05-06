@@ -41,4 +41,4 @@ Note: There's no edit or delete route because there's nothing to edit and DM's c
 * `POST /api/channels/:channel_id/memberships` adds current user to specified channel
 * `DELETE /api/channels/:channel_id/memberships` removes current user from specified channel
 <br>
-Note: Not sure how to handle memberships for DMs
+Note: Not entirely sure how to handle memberships for DMs since I can't tell if you can actually leave a DM/if leaving one takes that entry in the database table, and I don't think you can add users to a DM after it's already been created.
