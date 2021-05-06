@@ -10,14 +10,14 @@
         * `MemberList`
 
 ## If not logged in:
-* /
-  * SplashContent
-    * LoginHeader
-    * JoinPrompt
-* /login
-  * SessionForm
-* /signup
-    * SessionForm
+* `/`
+  * `SplashContent`
+    * `LoginHeader`
+    * `JoinPrompt`
+* `/login`
+  * `SessionForm`
+* `/signup`
+    * `SessionForm`
 
 ## If logged in:
 * `/`
