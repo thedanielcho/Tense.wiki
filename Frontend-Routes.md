@@ -21,7 +21,7 @@
 
 ## If logged in:
 * `/`
-  * `RightSidebar`
+  * `LeftSideBar`
     * `ChannelList`   
     * `DirectMessageList`
 * `/channel/:channelId`
