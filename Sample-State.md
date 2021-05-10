@@ -6,7 +6,6 @@
         id: 15,
         displayName: "Fif Teen",
         avatarImg: "somepath/my_pic.jpeg",
-        channels?: [1,89,52]
       },
       2: {
         id: 2,
@@ -25,14 +24,12 @@
         name: "#Go-for-it!",
         public: true,
         adminId: 2,
-        members: 15, //number of members in the channel
       },
       154: {
         id:154,
         name: "#general",
         public: true,
         admin_id: 15,
-        members: 144,
         description: "This is the general channel for general stuff", //When sidebar with description is open
         createdAt: "2021-5-14" //When sidebar with description is open
       }
@@ -94,12 +91,10 @@
   },
   ui: {
     loading: false,
-    modal: "Log in"
+    modal: "users" //Checking how the users in a channel
   },
   session: {
     currentUser: 2,
-    currentViewType: "channel", 
-    currentViewID: 4, 
   },
   errors: {
     signup: ["The email you have entered has already been used, please sign in here", "Passwords must be at least 18 characters long with at least 4 special characters"],
