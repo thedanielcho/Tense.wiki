@@ -32,7 +32,7 @@
   * `RightSidebar`
 * `/channel/:channelId/RightSidebar/about`
   * `Description`
-* `/channel/:channelId/RightSidebar`
+* `/channel/:channelId/RightSidebar/members`
   * `MemberList`
 * `/directmessages/:directMessageId`
   * `DirectMessage`
