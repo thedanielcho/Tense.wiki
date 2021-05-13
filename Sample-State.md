@@ -6,16 +6,19 @@
         id: 15,
         displayName: "Fif Teen",
         avatarImg: "somepath/my_pic.jpeg",
+        membershipId: 3
       },
       2: {
         id: 2,
         displayName: "Daniel Cho",
         avatarIimg: "somepath/me.png",
+        membershipId: 5
       },
       26: {
         id: 26,
         displayName: "notmyrealname",
         avatarIimg: "somepath/coolanimeprofilepicofnartuo.jpeg"
+        membershipId: 17
       }
     },
     channels: {
@@ -24,14 +27,12 @@
         name: "#Go-for-it!",
         public: true,
         adminId: 2,
-        memberIds: [1,2,54,72]
       },
       154: {
         id:154,
         name: "#general",
         public: true,
         admin_id: 15,
-        memberIds: [5,27,59,92],
         description: "This is the general channel for general stuff", //When sidebar with description is open
         createdAt: "2021-5-14" //When sidebar with description is open
       }
