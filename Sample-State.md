@@ -17,7 +17,7 @@
       26: {
         id: 26,
         displayName: "notmyrealname",
-        avatarIimg: "somepath/coolanimeprofilepicofnartuo.jpeg"
+        avatarIimg: "somepath/coolanimeprofilepicofnartuo.jpeg",
         membershipId: 17
       }
     },
