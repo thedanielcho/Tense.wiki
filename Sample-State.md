@@ -70,20 +70,6 @@
         id: 14,
       }
     },
-    memberships: {
-      6: {
-        id: 6,
-        userId: 2,
-        memberableId: 4,
-        memberableType: "channel",
-      },
-      76: {
-        id: 76,
-        userId: 12,
-        memberableId: 54,
-        memberableType: "direct_message",
-      }
-    },
     threads: {
       2: {
         id: 2,
