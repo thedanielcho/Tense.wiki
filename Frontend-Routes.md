@@ -23,7 +23,10 @@
 * `/`
   * `LeftSideBar`
     * `ChannelList`   
+      * `ChannelListItem`
     * `DirectMessageList`
+      * `DirectMessageListItem`
+  * `Header`
 * `/channel/:channelId`
   * `Channel`
     * `MessagesList`
