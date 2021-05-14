@@ -53,3 +53,7 @@ Tense is a clone of Slack, which allows users to communicate to groups of people
 ### 9. Threads
 * Add the ability to reply to specific messages and create threads
 * Threads will be displayed in the right sidebar
+
+### 10. Update information
+* Add the ability for the user to update their display name, email, password, or avatar images.
+* Add the ability for a user to update channel information, including name, description
