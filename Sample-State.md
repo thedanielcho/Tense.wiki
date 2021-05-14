@@ -75,6 +75,7 @@
       2: {
         id: 2,
         parentMessageId: 1,
+        childMessageIds: [51,61,78,98]
       }
     }
   },
