@@ -33,10 +33,13 @@
       * `MessageItem`
 * `/channel/:channelId/RightSidebar`
   * `RightSidebar`
+  * Always loads when sidebar is open
 * `/channel/:channelId/RightSidebar/about`
   * `Description`
+  * Loads a description onto the sidebar
 * `/channel/:channelId/RightSidebar/members`
   * `MemberList`
+  * Loads a member list onto the sidebar
 * `/directmessages/:directMessageId`
   * `DirectMessage`
     * `MessagesList`
